@@ -1,0 +1,67 @@
+THIRD-PARTY NOTICES — Walking Bass Trainer 1.1.0
+
+Original application source is licensed under MIT; see LICENSE.txt.
+Qt / PySide6 / Shiboken6 and PyGuitarPro are used under LGPL v3.
+They are unmodified. Qt is dynamically linked. The portable distribution retains
+separate replaceable DLLs and pyd files; the application source and rebuild script
+are supplied. PyGuitarPro is collected as replaceable Python source files.
+No commercial Qt license is required for this LGPL distribution.
+
+Official corresponding sources / exact-version package sources:
+Qt 6.12.0: https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/
+Qt for Python / Shiboken 6.12.0:
+https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.12.0-src/
+PyGuitarPro 0.11: https://pypi.org/project/PyGuitarPro/0.11/#files
+NumPy 2.5.5: https://pypi.org/project/numpy/2.5.5/#files
+attrs 26.1.0: https://pypi.org/project/attrs/26.1.0/#files
+CPython 3.13.17: https://www.python.org/downloads/source/
+PyInstaller 6.22.3: https://pypi.org/project/pyinstaller/6.22.3/#files
+
+License texts copied from installed packages are in LICENSES/ in the Windows download.
+The source repository also provides all original license files in LICENSES.zip;
+the build script extracts them when a LICENSES/ folder is not present.
+Qt upstream third-party attribution texts are in LICENSES/Qt-attributions/.
+Primary licensing documentation: https://doc.qt.io/qtforpython-6/licenses.html
+and https://doc.qt.io/qt-6/licensing.html
+
+The Core, Gui, Widgets, Network and Multimedia Qt runtime dependencies and their
+required Windows plugins are used. Qt PDF, Qt Virtual Keyboard and QML/Quick
+plugins are excluded. The audio device implementation is built into
+Qt Multimedia; FFmpeg media plugins and FFmpeg DLLs are excluded from this build.
+There are no voice recordings, soundfonts, sampled instruments, stock images or
+redistributed Windows fonts. The instrument waveforms and app icon are original
+programmatic assets. Fonts are provided by the user's operating system.
+
+Microsoft Visual C++ runtime files, where collected by PyInstaller, are the
+redistributable runtime components required by the official Python/Qt wheels.
+https://learn.microsoft.com/cpp/windows/redistributing-visual-cpp-files
+
+Build and test tools (PyInstaller, pytest) are not application runtime services.
+PyInstaller's GPL license has a bootloader distribution exception; its full notice
+is included. No reverse-engineering restriction is imposed by this application.
+
+INSTALLED VERSIONS AND LICENSE IDENTIFIERS
+
+PySide6 6.12.0
+License: LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+
+PySide6_Essentials 6.12.0
+License: LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+
+PySide6_Addons 6.12.0
+License: LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+
+shiboken6 6.12.0
+License: LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+
+PyGuitarPro 0.11
+License: LGPL-3.0-only
+
+attrs 26.1.0
+License: MIT
+
+numpy 2.5.5
+License: BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0
+
+PyInstaller 6.22.3
+License: GPLv2-or-later with a special exception which allows to use PyInstaller to build and distribute non-free programs (including commercial ones)

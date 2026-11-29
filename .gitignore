@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+user_data/
+exports/
+build/
+release/
+qa_output/
+*.tmp
+*.spec.bak
+.env
+.env.*
+*.log

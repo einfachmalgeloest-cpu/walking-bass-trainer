@@ -1,0 +1,15 @@
+WALKING BASS TRAINER 1.1.0 — VALIDATION / PRÜFUNG
+29 November 2026
+
+416 automated tests passed, including the unchanged generator, audio and GP5
+round-trip tests and new language-persistence, dialog and note-spelling tests.
+
+Native Windows integration passed: audio device clock, finite stop, custom
+progression transposition, exact project round-trip and a live German/English
+switch preserving the actual audio sink, exercise and mixer.
+Both theory pages, note explanations and German/English Qt file dialogs checked.
+The portable build is checked separately with the same --verify-bundle harness.
+
+Practical limits: tested with the available Windows default audio device.
+GP5 files are verified by reading them with PyGuitarPro. This test does not claim
+verification in the commercial Guitar Pro application. The executable is unsigned.
